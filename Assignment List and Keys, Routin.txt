@@ -1,0 +1,87 @@
+---Assignment: List and Keys, Routing – Explanation
+
+1. List and Keys
+
+a) What is a List?
+
+A List is a collection of similar items that can be displayed on the screen.
+In frontend frameworks like React, a list is normally created by taking an array and showing each item on the UI using a loop method (for example, map()).
+
+b) Why Lists are Needed?
+
+Lists help in displaying multiple repeated elements, such as:
+
+Product lists
+
+Student names
+
+Messages
+
+Menu items
+
+Using a list makes the code cleaner and avoids writing the same UI repeatedly.
+
+c) What are Keys?
+
+A key is a unique identifier given to each item in a list.
+Keys help the system identify which item is added, updated, or removed.
+
+d) Why Keys Are Important?
+
+They improve performance
+
+They prevent unwanted re-rendering
+
+They help React track items correctly
+
+They avoid errors when lists change
+
+e) Rules for Keys
+
+Keys should be unique
+
+Keys should not change
+
+Using array index is allowed but not recommended unless items never change
+
+
+
+2. Routing
+
+
+a) What is Routing?
+
+Routing means navigating between different pages or components in a web application without reloading the entire page.
+Modern applications use client-side routing to give a smoother experience.
+
+b) Why Routing is Used?
+
+Routing allows:
+
+Opening multiple pages inside one application
+
+Navigating without refreshing the page
+
+Better user experience
+
+Structured application layout
+
+c) Common Terms in Routing
+
+Route: A path or URL that opens a specific component
+
+Link: A clickable element that navigates to another route
+
+Browser Router / Router: A wrapper used to enable routing
+
+Outlet / Switch: Helps in placing different components based on the route
+
+d) Advantages of Routing
+
+Single-page behavior
+
+Faster page changes
+
+Clean navigation
+
+Easy component-based structure
